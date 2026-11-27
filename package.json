@@ -1,0 +1,55 @@
+{
+  "name": "moriesly-mobile",
+  "version": "1.0.0",
+  "description": "Mobile wrapper for Moriesly AI using Capacitor",
+  "main": "index.js",
+  "scripts": {
+    "build:web": "cd ../moriesly-apps && npm run build",
+    "copy:web": "node scripts/copy-web-build.js",
+    "build:all": "npm run build:web && npm run copy:web",
+    "build:web:revamp": "cd ../MorieslyRevamp && npm run build",
+    "copy:web:revamp": "node scripts/copy-web-build.js --src ../../MorieslyRevamp/dist",
+    "build:all:revamp": "npm run build:web:revamp && npm run copy:web:revamp",
+    "sync": "npm run build:all && npx cap sync",
+    "sync:android": "npm run build:all && npx cap sync android",
+    "sync:ios": "npm run build:all && npx cap sync ios",
+    "sync:revamp": "npm run build:all:revamp && npx cap sync",
+    "sync:android:revamp": "npm run build:all:revamp && npx cap sync android",
+    "sync:ios:revamp": "npm run build:all:revamp && npx cap sync ios",
+    "open:android": "npx cap open android",
+    "open:ios": "npx cap open ios",
+    "android": "npm run sync:android && npm run open:android",
+    "ios": "npm run sync:ios && npm run open:ios",
+    "android:revamp": "npm run sync:android:revamp && npm run open:android",
+    "ios:revamp": "npm run sync:ios:revamp && npm run open:ios",
+    "test:cors": "node scripts/test-cors.js",
+    "assets:generate": "npx capacitor-assets generate",
+    "assets:generate:android": "npx capacitor-assets generate --android",
+    "assets:generate:ios": "npx capacitor-assets generate --ios"
+  },
+  "keywords": [
+    "capacitor",
+    "mobile",
+    "android",
+    "ios"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^8.0.0"
+  },
+  "dependencies": {
+    "@capacitor-firebase/authentication": "^8.2.0",
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/app": "^8.1.0",
+    "@capacitor/camera": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/filesystem": "^8.0.0",
+    "@capacitor/haptics": "^8.0.0",
+    "@capacitor/ios": "^8.0.0",
+    "@capacitor/push-notifications": "^8.0.0",
+    "@capacitor/splash-screen": "^8.0.0",
+    "@capacitor/status-bar": "^8.0.0"
+  }
+}

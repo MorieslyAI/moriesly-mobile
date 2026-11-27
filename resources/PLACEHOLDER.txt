@@ -1,0 +1,93 @@
+=====================================
+📷 ICON & SPLASH SCREEN PLACEHOLDER
+=====================================
+
+Folder ini memerlukan 2 file gambar:
+
+1. icon.png
+   - Ukuran: 1024 x 1024 pixels
+   - Format: PNG
+   - Background: WAJIB (jangan transparan!)
+   - Fungsi: App icon di home screen
+
+2. splash.png
+   - Ukuran: 2732 x 2732 pixels
+   - Format: PNG
+   - Fungsi: Splash screen saat app dibuka
+
+=====================================
+🎨 CARA MEMBUAT:
+=====================================
+
+OPSI 1: Design Sendiri
+-----------------------
+• Canva (https://canva.com)
+  - Template: "App Icon" atau "Logo"
+  - Export: PNG 1024x1024
+
+• Figma (https://figma.com)
+  - Artboard: 1024x1024
+  - Export: PNG
+
+OPSI 2: AI Generator
+---------------------
+• DALL-E / Midjourney
+  Prompt: "minimalist app icon for health AI app,
+          flat design, modern, professional"
+
+• IconKitchen (https://icon.kitchen)
+  - Upload logo
+  - Generate various styles
+
+OPSI 3: Temporary Placeholder
+------------------------------
+Gunakan logo sederhana atau warna solid
+untuk testing dulu, nanti bisa diganti.
+
+=====================================
+🚀 SETELAH PUNYA GAMBAR:
+=====================================
+
+1. Taruh file di folder ini:
+   moriesly-mobile/resources/icon.png
+   moriesly-mobile/resources/splash.png
+
+2. Install tool generator:
+   npm install --save-dev @capacitor/assets
+
+3. Generate semua ukuran:
+   npm run assets:generate
+
+4. Sync ke native apps:
+   npm run sync:android
+   npm run sync:ios
+
+=====================================
+📝 TIPS DESIGN:
+=====================================
+
+Icon:
+• Simple dan recognizable
+• High contrast
+• Minimal atau tanpa text
+• Safe area: jangan taruh elemen penting di pinggir
+
+Splash Screen:
+• Background color match dengan app theme
+• Logo centered (safe area: 1200x1200 di tengah)
+• Simple design (cepat load)
+
+=====================================
+⚠️ PENTING:
+=====================================
+
+File icon.png dan splash.png HARUS ada
+sebelum generate assets!
+
+Kalau belum ada, app akan pakai
+default Capacitor icon (biru).
+
+=====================================
+
+Baca README.md di folder ini untuk
+panduan lengkap!
